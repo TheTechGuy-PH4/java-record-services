@@ -1,0 +1,21 @@
+{
+  "name": "CS320",
+  "tested_commit": "687820512f161f860c406f058088979563253eb9",
+  "workflow_run_id": 52804859624,
+  "conclusion": "success",
+  "jobs": [
+    {
+      "id": 163451377300,
+      "name": "verify (windows-latest)",
+      "conclusion": "success"
+    },
+    {
+      "id": 163451377689,
+      "name": "verify (ubuntu-latest)",
+      "conclusion": "success"
+    }
+  ],
+  "original_files_verified": 30,
+  "scope": "Maintained build and behavior, not a historical original-runtime reproduction.",
+  "junit_tests_per_platform": 28
+}

@@ -47,3 +47,5 @@ Appointment validation accepts an injectable `Clock`. Production constructors us
 [Audit findings](docs/AUDIT_FINDINGS.md) · [Validation](docs/VALIDATION.md) · [Class-to-maintained changes](docs/CLASS_TO_MAINTAINED_CHANGES.md)
 
 The original mixed JUnit 4/5 tests remain historical artifacts. Maintained Maven uses one explicit test engine and fails if no tests are discovered. The package name and familiar method names are retained; `getAddress()` corrects the old spelling while a deprecated `getAddres()` compatibility alias remains. Services are intended for a single process and are not synchronized for concurrent callers. All data disappears when the process exits.
+
+Verified on Linux and Windows: [passing GitHub Actions run](https://github.com/TheTechGuy-PH4/CS320/actions/runs/52804859624).
