@@ -1,0 +1,7 @@
+Contact added; count = 1
+Duplicate ID accepted = false
+Updated contact: Contact[C001, Avery]
+Task: Task[T001, Review catalog]
+Appointment (fixed demonstration clock): Appointment[A001, 2030-01-01T13:00:00Z, Portfolio review]
+Contact deleted; count = 0
+All records are in memory and are discarded when the process exits.

@@ -1,0 +1,27 @@
+name: Java service contracts
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Verify original files
+        run: python scripts/audit_originals.py
+      - name: Build and execute discovered tests
+        run: mvn --batch-mode clean verify
+      - name: Run the packaged demonstration
+        run: java -jar target/java-record-services-1.0.0.jar
